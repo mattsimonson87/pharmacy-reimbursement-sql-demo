@@ -1,0 +1,4 @@
+payer_name,paid_claims,expected_total,paid_total,flagged_claims,potential_underpayment
+Payer Lake,198,27717.24,27441.88,31,275.37
+Payer North,187,29881.33,29636.32,24,244.92
+Payer Prairie,157,25451.99,25223.67,24,228.26

@@ -1,0 +1,125 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 760 360"
+     font-family="Arial, sans-serif">
+
+  <!-- Relationships -->
+
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <path d="M380 75 V95 H180 V115"/>
+    <path d="M380 95 H580 V115"/>
+    <path d="M180 235 V275"/>
+  </g>
+
+  <path d="M320 175 H440"
+        stroke="#c58b28"
+        stroke-width="2"
+        stroke-dasharray="6 4"/>
+
+  <!-- Payers -->
+
+  <rect x="280" y="10" width="200" height="65"
+        rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+
+  <rect x="280" y="10" width="200" height="26"
+        rx="5" fill="#234766"/>
+
+  <text x="380" y="28" text-anchor="middle"
+        fill="white" font-size="14" font-weight="bold">
+    payers
+  </text>
+
+  <g font-size="12" fill="#334155">
+    <text x="292" y="52">PK: payer_id</text>
+    <text x="292" y="67">payer_name</text>
+  </g>
+
+  <!-- Claims -->
+
+  <rect x="40" y="115" width="280" height="120"
+        rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+
+  <rect x="40" y="115" width="280" height="26"
+        rx="5" fill="#234766"/>
+
+  <text x="180" y="133" text-anchor="middle"
+        fill="white" font-size="14" font-weight="bold">
+    claims
+  </text>
+
+  <g font-size="12" fill="#334155">
+    <text x="52" y="158">PK: claim_id</text>
+    <text x="52" y="175">FK: payer_id</text>
+    <text x="52" y="192">service_date, claim_status</text>
+    <text x="52" y="209">drug_code, pharmacy_id</text>
+    <text x="52" y="226">quantity, ingredient_basis</text>
+  </g>
+
+  <!-- Contracts -->
+
+  <rect x="440" y="115" width="280" height="120"
+        rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+
+  <rect x="440" y="115" width="280" height="26"
+        rx="5" fill="#234766"/>
+
+  <text x="580" y="133" text-anchor="middle"
+        fill="white" font-size="14" font-weight="bold">
+    contracts
+  </text>
+
+  <g font-size="12" fill="#334155">
+    <text x="452" y="158">PK: contract_id</text>
+    <text x="452" y="175">FK: payer_id</text>
+    <text x="452" y="192">effective_from, effective_to</text>
+    <text x="452" y="209">ingredient_multiplier</text>
+    <text x="452" y="226">dispensing_fee</text>
+  </g>
+
+  <!-- Payments -->
+
+  <rect x="40" y="275" width="280" height="75"
+        rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+
+  <rect x="40" y="275" width="280" height="26"
+        rx="5" fill="#234766"/>
+
+  <text x="180" y="293" text-anchor="middle"
+        fill="white" font-size="14" font-weight="bold">
+    payments
+  </text>
+
+  <g font-size="12" fill="#334155">
+    <text x="52" y="318">PK: payment_id</text>
+    <text x="52" y="333">FK: claim_id (unique)</text>
+    <text x="52" y="345">paid_amount, payment_date</text>
+  </g>
+
+  <!-- Cardinality -->
+
+  <g font-size="12" fill="#475569">
+    <text x="390" y="88">1</text>
+    <text x="188" y="110">N</text>
+    <text x="588" y="110">N</text>
+    <text x="188" y="249">1</text>
+    <text x="188" y="270">0..1</text>
+  </g>
+
+  <!-- Analytical relationship -->
+
+  <g font-size="11" fill="#946519" text-anchor="middle">
+    <text x="380" y="157">Contract</text>
+    <text x="380" y="169">matching</text>
+    <text x="380" y="190">Payer +</text>
+    <text x="380" y="203">service date</text>
+  </g>
+
+  <!-- Legend -->
+
+  <g font-size="12" fill="#475569">
+    <text x="440" y="280">PK = Primary key</text>
+    <text x="440" y="300">FK = Foreign key</text>
+    <text x="440" y="320">Dashed line = Analytical join</text>
+  </g>
+
+</svg>

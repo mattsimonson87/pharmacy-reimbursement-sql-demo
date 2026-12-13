@@ -1,6 +1,19 @@
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+
+# Credentials
+.env
+
+# SQLite temporary files
 *.sqlite-journal
 *.sqlite-wal
 *.sqlite-shm
+
+# System files
 .DS_Store
+Thumbs.db
 __pycache__/
-.env

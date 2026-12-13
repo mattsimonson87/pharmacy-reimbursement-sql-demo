@@ -230,7 +230,9 @@ ui <- page_navbar(
       
       p(
         class = "text-muted",
-        "Select a claim to investigate its reimbursement calculation."
+        bs_icon("hand-index-thumb"),
+        " Click any claim row to view its detailed
+    reimbursement reconciliation below."
       ),
       
       DTOutput("claim_table")

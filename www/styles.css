@@ -13,6 +13,28 @@
   z-index: 1050 !important;
 }
 
+/* Interactive claim investigation table */
+
+#claim_table tbody tr,
+#claim_table tbody td {
+  cursor: pointer !important;
+}
+
+#claim_table tbody tr:hover > td {
+  background-color: #e8f0f7 !important;
+  transition: background-color 0.15s ease;
+}
+
+#claim_table tbody tr.selected > td {
+  background-color: #d0e2f2 !important;
+  color: #234766 !important;
+  box-shadow: none !important;
+}
+
+#claim_table tbody tr.selected:hover > td {
+  background-color: #c0d7eb !important;
+}
+
 /* Executive insights */
 
 .executive-insights .card-header {
